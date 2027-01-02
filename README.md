@@ -50,7 +50,7 @@ Python, Google Earth Engine, Landsat 8, rasterio, NumPy, Matplotlib, Google Cola
 ---
 
 Project from the Computer Vision Specialization
-(Sigmoidal, module 2), with my own study region and analysis.
+(Sigmoidal, module 2), taught by Professor Carlos Melo, with my own study region and analysis.
 Author: Kaline Souza dos Santos.
 
 ## Articles
